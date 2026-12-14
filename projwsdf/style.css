@@ -1,0 +1,538 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@600&display=swap');
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.shapka {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee;
+}
+
+.loga {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Impact, sans-serif;
+    letter-spacing: 1px;
+    color: #000;
+}
+
+.men {
+    display: flex;
+    gap: 25px;
+    flex:1;
+    position: absolute;
+    left:40%;
+
+
+}
+
+.men a {
+    text-decoration: none; 
+    color: #000;           
+    font-size: 14px;
+
+}
+.iico {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    font-size: 20px;
+}
+
+.iico span {
+    filter:grayscale(100%) brightness(0);
+}
+
+
+.sliz {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff(214, 214, 214);
+    padding: 30px;
+    gap: 15px;
+}
+
+.shmot {
+    display: flex;
+    gap: 40px;
+    width: 620px;;
+    overflow: hidden;
+    justify-content: flex-start;
+    scroll-behavior: smooth;
+    flex-shrink: 0;
+}
+
+.normald {
+    text-align: center;
+    color: #000;
+    flex-shrink: 0;
+    width: 180px;
+}
+
+.normald img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 6px;
+}
+
+.normald p {
+    font-size: 18px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    margin: 0;
+}
+
+.strelka {
+    background-color: #444;
+    color: #fff;
+    border: none;
+    width: 35px;
+    height: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.strelka:hover {
+    background-color: #666;
+}
+
+
+.lenta {
+        display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    max-width: 1400px;
+    margin: 50px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+.newSHMot {
+        position: relative;
+    height: 350px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #e0e0e0;
+}
+.newSHMot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.newSHMot p {
+        position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #000;
+    font-size: 16px;
+    font-family: 'Unbounded', Arial, sans-serif;
+    font-weight: 600;
+    margin: 0;
+}
+.eshe {
+    max-width: 1400px;
+    margin: 40px auto 20px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+    text-align: left;
+    font-family: 'Unbounded', Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #000;
+}
+
+
+
+.tov-block {
+        max-width: 1400px;
+    margin: 50px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+.tov-eshe {
+    font-size: 22px;
+    font-weight: normal;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.tov-set {
+            display: flex;
+    gap: 15px;
+    overflow: hidden;
+    scroll-behavior: smooth;
+}
+
+.tov {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    transition: all 0.2s;
+    cursor: pointer;
+    flex: 0 0 calc((100% - 30px) / 3);
+    box-sizing: border-box;
+}
+
+.tov:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+}
+
+.tov-fotka {
+     position: relative;
+    height: 540px;
+    background-color: #f6f6f6;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.tov-fotka img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.foto2 {
+    display: none;
+}
+
+.tov:hover .foto1 {
+    display: none;
+}
+
+.tov:hover .foto2 {
+    display: block;
+}
+
+.pred {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #fff;
+    color: #000;
+    font-size: 10px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 2;
+}
+
+.heart {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 22px;
+    color: #888;
+    opacity: 0;
+    transition: opacity 0.2s;
+    z-index: 2;
+}
+
+.tov:hover .heart {
+    opacity: 1;
+}
+
+.tochka {
+    position: absolute;
+    bottom: 10px;
+    right: 12px;
+    font-size: 14px;
+    color: #000;
+    letter-spacing: 2px;
+    z-index: 2;
+}
+
+.tov-name {
+    font-size: 14px;
+    color: #333;
+    margin: 0 0 6px 0;
+}
+
+.tov-name {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000;
+    margin: 0;
+}
+
+
+.strelka-tov {
+    position: absolute;
+    top: 55%;
+    transform: translateY(-50%);
+    background-color: #444;
+    color: #fff;
+    border: none;
+    width: 35px;
+    height: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.strelka-tov.left {
+    left: 0px;
+}
+
+.strelka-tov.right {
+    right: 0px;
+}
+
+.snezhinka {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 999; 
+    overflow: hidden;
+}
+.sneg {
+    position: absolute;
+    top: -30px;
+    color: #9bc4e2;
+    animation: padat linear infinite;
+    user-select: none;
+}
+@keyframes padat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(105vh) rotate(360deg);
+        opacity: 0.2;
+    }
+}
+
+
+
+.akc-blok {
+    max-width: 1400px;
+    margin: 50px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.akc-name {
+        font-size: 22px;
+    font-weight: normal;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.akc-set {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.akca {
+        position: relative;
+    height: 380px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ddd;
+    cursor: pointer;
+}
+.akca img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.akca:hover img {
+    transform: scale(1.03);
+}
+
+.akca::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    z-index: 1;
+}
+
+.akca-tekt {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 2;
+}
+.akca-mal {
+    font-size: 12px;
+    color: #ddd;
+    margin: 0 0 5px 0;
+}
+.akca-bol {
+        font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    margin: 0;
+}
+
+.acc-block {
+    max-width: 1400px;
+    margin: 50px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+.acc-set {
+    display: flex;
+    gap: 15px;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+}
+
+.strelka-acc {
+    position: absolute;
+    top: 55%;
+    transform: translateY(-50%);
+    background-color: #444;
+    color: #fff;
+    border: none;
+    width: 35px;
+    height: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.strelka-acc.left {
+    left: 5px;
+}
+
+.strelka-acc.right {
+    right: 5px;
+}
+
+
+
+
+.pod {
+    background-color: #0a0a0a;
+    color: #fff;
+    padding: 60px 40px;
+    margin-top: 60px;
+    font-family: Arial, sans-serif;
+}
+
+.pod-vnu {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.pod-cld {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.podv-zfg {
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.podv-sse {
+    color: #999;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.podv-sse:hover {
+    color: #fff;
+}
+
+.pod-pra {
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.pod-logo {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Impact, sans-serif;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.pod-social {
+    display: flex;
+    gap: 12px;
+}
+
+.podv-item {
+    color: #999;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid #444;
+    padding: 5px 7px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.podv-item:hover {
+    color: #fff;
+    border-color: #fff;
+}
+
+.pod-info {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.pod-cop {
+    color: #777;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+
+
+.menu-knopka {
+    cursor: pointer;
+    font-size: 14px;
+    color: #000;
+}
+
+.menu-knopka:hover {
+    color: #666;
+}
